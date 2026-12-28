@@ -13,6 +13,7 @@ Screens from the public pages of [tibamli.com](https://tibamli.com/), December 2
 | 07 | [MotionSensesLab](07-MotionSensesLab.jpg) | Neuroscience simulation |
 | 08 | [MindMotionLab](08-MindMotionLab.jpg) | Medical consultation simulation |
 | 10 | [Prototype Overview](10-Prototype-Overview.md) | Brief description and live website link |
+| – | [Users](Users) | How each user works and communicates |
 
 ## 01 – Homepage
 Tibamli platform homepage
