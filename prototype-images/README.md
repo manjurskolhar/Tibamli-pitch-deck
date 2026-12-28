@@ -1,24 +1,55 @@
 # Tibamli prototype images
 
-Screens from the product pages at [tibamli.com](https://tibamli.com/), December 2026. All patients shown are fictional.
+Screens from the public pages of [tibamli.com](https://tibamli.com/), December 2026. All patients shown are fictional.
 
-## ChartLab: electronic health records
-![ChartLab](1-ChartLab.jpg)
+| No. | Item | Description |
+|---|---|---|
+| 01 | [Homepage](01-Homepage.jpg) | Tibamli platform homepage |
+| 02 | [ChartLab](02-ChartLab.jpg) | EHR simulation interface |
+| 03 | [CodeLab](03-CodeLab.jpg) | Medical coding and claims interface |
+| 04 | [SQLLab](04-SQLLab.jpg) | Healthcare database exercises |
+| 05 | [DMLab](05-DMLab.jpg) | Healthcare data mining interface |
+| 06 | [BedsideLab](06-BedsideLab.jpg) | Nursing clinical simulation |
+| 07 | [MotionSensesLab](07-MotionSensesLab.jpg) | Neuroscience simulation |
+| 08 | [MindMotionLab](08-MindMotionLab.jpg) | Medical consultation simulation |
+| 10 | [Prototype Overview](10-Prototype-Overview.md) | Brief description and live website link |
 
-## CodeLab: ICD-10 coding and claims
-![CodeLab](2-CodeLab.jpg)
+## 01 – Homepage
+Tibamli platform homepage
 
-## SQLLab: hospital data queries
-![SQLLab](3-SQLLab.jpg)
+![Homepage](01-Homepage.jpg)
 
-## DMLab: health data mining
-![DMLab](4-DMLab.jpg)
+## 02 – ChartLab
+EHR simulation interface
 
-## BedsideLab: nursing clinical judgment
-![BedsideLab](5-BedsideLab.jpg)
+![ChartLab](02-ChartLab.jpg)
 
-## MotionSensesLab: neuroscience cases
-![MotionSensesLab](6-MotionSensesLab.jpg)
+## 03 – CodeLab
+Medical coding and claims interface
 
-## MindMotionLab: foundations of medical practice
-![MindMotionLab](7-MindMotionLab.jpg)
+![CodeLab](03-CodeLab.jpg)
+
+## 04 – SQLLab
+Healthcare database exercises
+
+![SQLLab](04-SQLLab.jpg)
+
+## 05 – DMLab
+Healthcare data mining interface
+
+![DMLab](05-DMLab.jpg)
+
+## 06 – BedsideLab
+Nursing clinical simulation
+
+![BedsideLab](06-BedsideLab.jpg)
+
+## 07 – MotionSensesLab
+Neuroscience simulation
+
+![MotionSensesLab](07-MotionSensesLab.jpg)
+
+## 08 – MindMotionLab
+Medical consultation simulation
+
+![MindMotionLab](08-MindMotionLab.jpg)
